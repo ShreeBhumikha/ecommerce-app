@@ -1,0 +1,154 @@
+/* Import a playful font (optional) */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap');
+
+* {
+  font-family: 'Nunito', sans-serif;
+}
+
+body {
+  background-color: #FFF5E4; /* cream background */
+  margin: 0;
+  padding: 0;
+}
+
+/* Pastel Navbar */
+.navbar-pastel {
+  background: linear-gradient(135deg, #FFDAC1 0%, #FFD1DC 100%);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.navbar-pastel .navbar-brand {
+  font-weight: 700;
+  color: #6B5B7B !important;
+  font-size: 1.8rem;
+}
+
+.navbar-pastel .nav-link {
+  color: #6B5B7B !important;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.navbar-pastel .nav-link:hover {
+  color: #4A3F5C !important;
+  transform: scale(1.05);
+}
+
+/* Pastel Buttons */
+.btn-pastel-primary {
+  background-color: #C7CEEA;
+  border: none;
+  color: #4A3F5C;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-pastel-primary:hover {
+  background-color: #B5B9E0;
+  color: #2E2A3A;
+}
+
+.btn-pastel-success {
+  background-color: #B5EAD7;
+  border: none;
+  color: #3B5E50;
+}
+
+.btn-pastel-success:hover {
+  background-color: #9DCFBC;
+}
+
+.btn-pastel-warning {
+  background-color: #FFDAC1;
+  border: none;
+  color: #7A5A3C;
+}
+
+/* Cards */
+.product-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid #FFD1DC;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(255, 209, 220, 0.4);
+  border-color: #FFB6C1;
+}
+
+.product-card .card-title {
+  color: #6B5B7B;
+  font-weight: 700;
+}
+
+.product-card .card-img-top {
+  border-bottom: 2px solid #FFDAC1;
+}
+
+/* Toast notifications */
+.toast {
+  background: #B5EAD7 !important;
+  color: #3B5E50 !important;
+  border-radius: 15px;
+}
+
+/* Pagination */
+.pagination .page-link {
+  color: #6B5B7B;
+  border: 1px solid #FFD1DC;
+}
+
+.pagination .page-item.active .page-link {
+  background-color: #FFD1DC;
+  border-color: #FFD1DC;
+  color: #6B5B7B;
+}
+
+/* Admin sidebar */
+.admin-sidebar .card {
+  background: #FFF5F5;
+  border: 1px solid #FFD1DC;
+  border-radius: 20px;
+}
+
+.admin-sidebar .btn {
+  border-radius: 15px;
+  margin-bottom: 5px;
+}
+
+/* Modal */
+.modal-content {
+  border-radius: 20px;
+  border: 2px solid #FFD1DC;
+}
+
+/* Forms */
+.form-control:focus {
+  border-color: #C7CEEA;
+  box-shadow: 0 0 0 0.2rem rgba(199, 206, 234, 0.25);
+}
+.btn-outline-pastel {
+  background: transparent;
+  border: 2px solid #FFD1DC;
+  color: #6B5B7B;
+  font-weight: 600;
+  border-radius: 25px;
+  transition: all 0.2s;
+}
+.btn-outline-pastel:hover {
+  background: #FFD1DC;
+  color: #4A3F5C;
+}
+.btn-pastel-success {
+  background-color: #B5EAD7;
+  border: none;
+  color: #3B5E50;
+  font-weight: 600;
+  border-radius: 25px;
+}
+.btn-pastel-success:hover {
+  background-color: #9DCFBC;
+}
