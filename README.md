@@ -1,5 +1,5 @@
 
-# 🛍️ E-Shop – Full Stack E-Commerce Application
+#  E-Shop – Full Stack E-Commerce Application
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.4.1-brightgreen)
 ![React](https://img.shields.io/badge/React-18-blue)
@@ -11,7 +11,7 @@ A modern, pastel‑themed e‑commerce web application built with **Spring Boot*
 
 ---
 
-## 📸 Screenshots
+##  Screenshots
 
 | Homepage | Cart |
 |----------|------|
@@ -27,9 +27,9 @@ A modern, pastel‑themed e‑commerce web application built with **Spring Boot*
 
 ---
 
-## ✨ Features
+##  Features
 
-### 🛒 Customer Features
+### Customer Features
 - Browse products from FakeStore API + admin‑added products
 - Search, filter by category, sort by name/price
 - Add to cart (any product – FakeStore items are imported automatically)
@@ -38,13 +38,13 @@ A modern, pastel‑themed e‑commerce web application built with **Spring Boot*
 - Order placement with confirmation page
 - User registration and JWT login
 
-### 👑 Admin Features
+###  Admin Features
 - Dashboard with stats: total products, orders, users, revenue
 - Order management (update status: Pending → Delivered)
 - Product management (Add, Edit, Delete)
 - Secure admin routes (only admins can access)
 
-### 🔐 Security
+###  Security
 - JWT authentication (24‑hour token)
 - BCrypt password encryption
 - Role‑based authorization (USER / ADMIN)
@@ -52,7 +52,7 @@ A modern, pastel‑themed e‑commerce web application built with **Spring Boot*
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer       | Technology                          |
 |-------------|-------------------------------------|
@@ -64,7 +64,7 @@ A modern, pastel‑themed e‑commerce web application built with **Spring Boot*
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Java 21
@@ -110,7 +110,7 @@ A modern, pastel‑themed e‑commerce web application built with **Spring Boot*
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
 ### Auth
 | Method | Endpoint          | Description          |
@@ -157,7 +157,7 @@ A modern, pastel‑themed e‑commerce web application built with **Spring Boot*
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 ecommerce-app/
@@ -187,7 +187,7 @@ ecommerce-app/
 
 ---
 
-## 🌐 Live Demo (Coming Soon)
+##  Live Demo (Coming Soon)
 - Frontend: `https://eshop-app.vercel.app`
 - Backend API: `https://eshop-api.onrender.com`
 
@@ -195,10 +195,10 @@ ecommerce-app/
 
 ---
 
-## 📝 License
+##  License
 This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-## 🙋‍♂️ Author
+## Author
 [ShreeBhumikha](https://github.com/ShreeBhumikha)
